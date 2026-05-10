@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".mainGameScreen">
+
+    <ImageButton
+        android:id="@+id/oppdice4"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="184dp"
+        android:contentDescription="Opponent Dice 4"
+        android:scaleType="centerInside"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/oppdice2"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:src="@tools:sample/avatars" />
+
+    <ImageButton
+        android:id="@+id/oppdice3"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="10dp"
+        android:contentDescription="Opponent Dice 3"
+        android:scaleType="centerInside"
+        app:layout_constraintEnd_toStartOf="@+id/oppdice5"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/oppdice1"
+        app:layout_constraintTop_toBottomOf="@+id/oppdice2"
+        tools:src="@tools:sample/avatars" />
+
+    <ImageButton
+        android:id="@+id/oppdice1"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="10dp"
+        android:contentDescription="Opponent Dice 1"
+        android:scaleType="centerInside"
+        app:layout_constraintEnd_toStartOf="@+id/oppdice3"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/oppdice2"
+        tools:src="@tools:sample/avatars" />
+
+
+    <ImageButton
+        android:id="@+id/oppdice5"
+        android:layout_width="61dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="10dp"
+        android:contentDescription="Opponent Dice 5"
+        android:scaleType="centerInside"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/oppdice3"
+        app:layout_constraintTop_toBottomOf="@+id/oppdice4"
+        tools:src="@tools:sample/avatars" />
+
+    <ImageButton
+        android:id="@+id/oppdice2"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="184dp"
+        android:contentDescription="Opponent Dice 2"
+        android:scaleType="centerInside"
+        app:layout_constraintEnd_toStartOf="@+id/oppdice4"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:src="@tools:sample/avatars" />
+
+    <ImageButton
+        android:id="@+id/dice3"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="77dp"
+        android:layout_marginBottom="10dp"
+        android:contentDescription="Dice 3"
+        android:scaleType="centerInside"
+        app:layout_constraintBottom_toTopOf="@+id/dice2"
+        app:layout_constraintEnd_toStartOf="@+id/dice5"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/dice1"
+        app:layout_constraintTop_toBottomOf="@+id/oppdice3"
+        tools:src="@tools:sample/avatars" />
+
+    <ImageButton
+        android:id="@+id/dice1"
+        android:layout_width="61dp"
+        android:layout_height="60dp"
+        android:layout_marginBottom="10dp"
+        android:contentDescription="Dice 1"
+        android:scaleType="centerInside"
+        app:layout_constraintBottom_toTopOf="@+id/dice2"
+        app:layout_constraintEnd_toStartOf="@+id/dice3"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:src="@tools:sample/avatars" />
+
+    <ImageButton
+        android:id="@+id/dice4"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="10dp"
+        android:contentDescription="Dice 4"
+        android:scaleType="centerInside"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/dice2"
+        app:layout_constraintTop_toBottomOf="@+id/dice5"
+        tools:src="@tools:sample/avatars" />
+
+    <ImageButton
+        android:id="@+id/dice2"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="10dp"
+        android:contentDescription="Dice 2"
+        android:scaleType="centerInside"
+        app:layout_constraintEnd_toStartOf="@+id/dice4"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/dice1"
+        tools:src="@tools:sample/avatars" />
+
+    <ImageButton
+        android:id="@+id/dice5"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_marginBottom="10dp"
+        android:contentDescription="Dice 5"
+        android:scaleType="centerInside"
+        app:layout_constraintBottom_toTopOf="@+id/dice4"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/dice3"
+        app:layout_constraintTop_toTopOf="@+id/dice3"
+        tools:src="@tools:sample/avatars" />
+
+    <TextView
+        android:id="@+id/targetScoreText"
+        android:layout_width="92dp"
+        android:layout_height="54dp"
+        android:layout_marginStart="90dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="90dp"
+        android:layout_marginBottom="8dp"
+        android:gravity="center"
+        android:text="0"
+        android:textSize="34sp"
+        android:textStyle="bold|italic"
+        app:layout_constraintBottom_toTopOf="@+id/dice3"
+        app:layout_constraintEnd_toStartOf="@+id/scoreText"
+        app:layout_constraintHorizontal_chainStyle="spread_inside"
+        app:layout_constraintStart_toEndOf="@+id/oppScoreText"
+        app:layout_constraintTop_toBottomOf="@+id/oppdice3" />
+
+    <TextView
+        android:id="@+id/oppScoreText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="29dp"
+        android:text="Score: 0"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@+id/scoreText"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintHorizontal_chainStyle="spread_inside"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/oppdice1" />
+
+    <TextView
+        android:id="@+id/scoreText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="29dp"
+        android:text="Score: 0"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/oppScoreText"
+        app:layout_constraintTop_toBottomOf="@+id/oppdice5" />
+
+    <Button
+        android:id="@+id/scoreButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="106dp"
+        android:text="@string/scoredice"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/dice3" />
+
+    <Button
+        android:id="@+id/rerollButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="@string/rerolldice"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/scoreButton" />
+
+    <ImageView
+        android:id="@+id/oppPic"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_marginBottom="20dp"
+        app:layout_constraintBottom_toTopOf="@+id/oppdice4"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:srcCompat="@tools:sample/avatars" />
+
+    <TextView
+        android:id="@+id/oppTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/opponent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/oppPic" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

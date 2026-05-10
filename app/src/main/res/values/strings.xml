@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Dice Game Project</string>
+    <string name="playbutton">Play</string>
+    <string name="optionsbutton">Options</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="scoredice">Score</string>
+    <string name="rerolldice">Reroll</string>
+    <string name="title">Dice Game</string>
+    <string name="exitgame">Exit</string>
+    <string name="main_menu">Main Menu</string>
+    <string name="win_text">You Win!</string>
+    <string name="lose_text">You Lose!</string>
+    <string name="select_image">Select Image</string>
+    <string name="opponent">Opponent</string>
+</resources>
